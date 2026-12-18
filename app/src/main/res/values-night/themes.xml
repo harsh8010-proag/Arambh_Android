@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Keep StudyGrid calm study canvas consistent across system themes. -->
+    <style name="Base.Theme.Arambh" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_amber_soft</item>
+        <item name="colorOnPrimaryContainer">@color/brand_orange_dark</item>
+        <item name="colorSecondary">@color/brand_gold</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="android:windowBackground">@color/canvas_background</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/divider_subtle</item>
+        <item name="android:statusBarColor">@color/canvas_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

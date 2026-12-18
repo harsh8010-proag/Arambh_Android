@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="108">
+
+    <!-- Soft warm-cream circular backdrop so illustration pops cleanly on gradient card -->
+    <path
+        android:fillColor="#FFF7ED"
+        android:pathData="M60,8 A46,46 0 1,1 59.9,8 Z" />
+
+    <!-- Subtle inner warm highlight ring -->
+    <path
+        android:pathData="M60,12 A42,42 0 1,1 59.9,12 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFE4CC" />
+
+    <!-- Soft lamp light cone -->
+    <path
+        android:pathData="M30,34 L14,78 L58,78 L39,34 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="36"
+                android:endY="78"
+                android:startX="36"
+                android:startY="34"
+                android:type="linear">
+                <item
+                    android:color="#55FFB338"
+                    android:offset="0.0" />
+                <item
+                    android:color="#08FFB338"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Desk surface -->
+    <path
+        android:fillColor="#5C3D2E"
+        android:pathData="M14,78 H106 A2.5,2.5 0 0,1 108.5,80.5 V82.5 A2.5,2.5 0 0,1 106,85 H14 A2.5,2.5 0 0,1 11.5,82.5 V80.5 A2.5,2.5 0 0,1 14,78 Z" />
+
+    <!-- Desk Lamp Stand -->
+    <path
+        android:fillColor="#2D2622"
+        android:pathData="M19,78 H30 L28,75 H21 Z" />
+    <path
+        android:pathData="M24.5,75 L20,52 L32,34"
+        android:strokeWidth="2.4"
+        android:strokeColor="#2D2622"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Lamp shade -->
+    <path
+        android:fillColor="#FF6B1A"
+        android:pathData="M27,31 L39,28 L41,37 L29,39 Z" />
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M32,38 A3.2,3.2 0 1,0 38.4,37 Z" />
+
+    <!-- Stack of books on right -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M85,73 H102 A1.5,1.5 0 0,1 103.5,74.5 V78 H85 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M87,68 H100 A1.5,1.5 0 0,1 101.5,69.5 V73 H87 Z" />
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M88,63 H99 A1.5,1.5 0 0,1 100.5,64.5 V68 H88 Z" />
+
+    <!-- Student Hoodie (deep slate-navy for high contrast on orange/cream) -->
+    <path
+        android:fillColor="#2D3142"
+        android:pathData="M48,59 C48,50 54,46 62,46 C70,46 76,50 76,59 L79,78 H45 Z" />
+    <path
+        android:fillColor="#3D4259"
+        android:pathData="M53,50 C56,48.5 59,48 62,48 C59.5,56 58,67 57,78 H48 Z" />
+
+    <!-- Student Head -->
+    <path
+        android:fillColor="#F4C29F"
+        android:pathData="M62,24 A10,10 0 1,1 61.9,24 Z" />
+
+    <!-- Hair -->
+    <path
+        android:fillColor="#1F1A17"
+        android:pathData="M52,33 C51,25 56,21 63,21 C69,21 73,25 72,32 C69.5,28.5 65.5,27.5 61,27.5 C57,27.5 53.5,29.5 52,33 Z" />
+
+    <!-- Focused eyes & warm smile -->
+    <path
+        android:fillColor="#1F1A17"
+        android:pathData="M57,33.5 A1.2,1.2 0 1,1 56.9,33.5 Z M64,33.5 A1.2,1.2 0 1,1 63.9,33.5 Z" />
+    <path
+        android:pathData="M58,38 Q60.5,40.5 64,38"
+        android:strokeWidth="1.4"
+        android:strokeColor="#8D5534"
+        android:strokeLineCap="round" />
+
+    <!-- Open notebook on desk -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,71 L61,68.5 L79,71 L77.5,78 H43.5 Z" />
+    <path
+        android:pathData="M61,68.5 L61,78"
+        android:strokeWidth="1.2"
+        android:strokeColor="#E8E2DA" />
+    <path
+        android:pathData="M47,73 L57,72 M47,75.5 L57,74.5 M65,72 L74,73 M65,74.5 L74,75.5"
+        android:strokeWidth="1.1"
+        android:strokeColor="#C7BFB7"
+        android:strokeLineCap="round" />
+
+    <!-- Arms & hands -->
+    <path
+        android:fillColor="#252836"
+        android:pathData="M48,60 L43,72 L48.5,74.5 L54,64 Z" />
+    <path
+        android:fillColor="#252836"
+        android:pathData="M75.5,60 L80.5,72 L75,74.5 L70,64 Z" />
+    <path
+        android:fillColor="#F4C29F"
+        android:pathData="M45.5,73 A2.8,2.8 0 1,1 45.4,73 Z M77.5,73 A2.8,2.8 0 1,1 77.4,73 Z" />
+
+    <!-- Warm mug with tiny steam -->
+    <path
+        android:fillColor="#FF6B1A"
+        android:pathData="M33,71 H39.5 V78 H33 Z" />
+    <path
+        android:pathData="M39.5,72.5 C42,72.5 42,76.5 39.5,76.5"
+        android:strokeWidth="1.3"
+        android:strokeColor="#FF6B1A" />
+    <path
+        android:pathData="M34.5,68.5 Q36,66 34.5,63.5 M37.8,68.5 Q39.3,66 37.8,63.5"
+        android:strokeWidth="1.1"
+        android:strokeColor="#FFA726"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle sparkle -->
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M89,24 L90.6,28 L94.5,29.5 L90.6,31 L89,35 L87.4,31 L83.5,29.5 L87.4,28 Z" />
+</vector>

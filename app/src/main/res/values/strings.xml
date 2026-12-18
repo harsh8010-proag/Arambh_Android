@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">StudyGrid</string>
+    <string name="app_tagline">Plan smart. Focus deeper. Own every day.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_focus">Focus</string>
+
+    <!-- Home Dashboard -->
+    <string name="title_home">Today\'s Overview</string>
+    <string name="subtitle_home">Your daily study dashboard, sessions, and urgent deadlines will appear here.</string>
+    <string name="home_greeting_morning">Good Morning, Scholar</string>
+    <string name="home_greeting_afternoon">Keep Going, Scholar</string>
+    <string name="home_greeting_evening">Good Evening, Finish Strong</string>
+    <string name="home_greeting_night">Quiet Hours, Deep Focus</string>
+    <string name="home_quote_1">Small focused steps today build unstoppable confidence tomorrow.</string>
+    <string name="home_quote_2">One distraction-free session at a time—you\'ve got this.</string>
+    <string name="home_quote_3">Consistency beats intensity. Show up for your goals today.</string>
+    <string name="home_quote_4">Every chapter mastered brings your dream closer.</string>
+    <string name="home_quick_focus">Start Focus</string>
+    <string name="home_today_focus_pill">%1$s focused today</string>
+    <string name="home_momentum_badge">Daily Momentum</string>
+    <string name="home_tasks_completed_format">Tasks Completed: %1$d / %2$d</string>
+    <string name="home_today_sessions_title">Today\'s Study Sessions</string>
+    <string name="home_today_sessions_empty">No study sessions scheduled for today. Add time slots in the Timetable tab.</string>
+    <string name="home_urgent_deadlines_title">Urgent Deadlines (Next 48 Hours)</string>
+    <string name="home_urgent_deadlines_empty">No urgent deadlines in the next 48 hours. Keep up the momentum!</string>
+
+    <!-- Tasks & Deadlines -->
+    <string name="title_tasks">Tasks &amp; Deadlines</string>
+    <string name="subtitle_tasks">Track assignments, priorities, and upcoming due reminders here.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Completed</string>
+    <string name="tasks_empty_all">No tasks yet. Tap + to add your first study task.</string>
+    <string name="tasks_empty_pending">All caught up! No pending tasks right now.</string>
+    <string name="tasks_empty_completed">No completed tasks yet. Check off a task to build momentum.</string>
+    <string name="tasks_count_format">%1$d pending · %2$d total</string>
+
+    <!-- Task Editor Dialog / Bottom Sheet -->
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="hint_task_title">Task title (e.g., Solve Calculus Chapter 4)</string>
+    <string name="error_task_title_required">Please enter a task title</string>
+    <string name="label_subject">Subject</string>
+    <string name="label_priority">Priority Level</string>
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+    <string name="label_due_date_time">Due Date &amp; Time</string>
+    <string name="label_due_date">Date</string>
+    <string name="label_due_time">Time</string>
+    <string name="btn_pick_date">Pick Date</string>
+    <string name="btn_pick_time">Pick Time</string>
+    <string name="label_enable_reminder">Enable study reminder</string>
+    <string name="label_enable_reminder_sub">Notifies you with sound even if StudyGrid is closed</string>
+    <string name="reminder_permission_denied">Notification permission is needed for study reminders &amp; timer alerts.</string>
+    <string name="reminder_exact_alarm_recommended">Allow Alarms &amp; Reminders so your study alert rings right on time.</string>
+    <string name="reminder_past_time_warning">Reminder time is in the past; task saved without alarm.</string>
+    <string name="btn_save_task">Save Task</string>
+    <string name="btn_update_task">Update Task</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="delete_task_title">Delete Task</string>
+    <string name="delete_task_message">Remove \"%1$s\" from your study planner?</string>
+
+    <!-- Notifications & Alarms -->
+    <string name="notification_channel_name">Study Task Reminders</string>
+    <string name="notification_channel_description">Alerts for upcoming StudyGrid study deadlines</string>
+    <string name="notification_reminder_title">StudyGrid Study Reminder</string>
+    <string name="timer_channel_name">Focus Timer Alarms</string>
+    <string name="timer_channel_description">Loud alarm sound and alerts when a StudyGrid focus or break timer ends</string>
+    <string name="timer_notification_focus_title">Focus Session Complete!</string>
+    <string name="timer_notification_focus_body">Great work! Logged %1$d mins of %2$s.</string>
+    <string name="timer_notification_break_title">Break Complete!</string>
+    <string name="timer_notification_break_body">Your %1$d min break is over. Ready for the next study block?</string>
+    <string name="timer_action_stop_alarm">Stop Alarm</string>
+
+    <string name="timer_permission_banner_title">Enable Timer Alarms</string>
+    <string name="timer_permission_notif_title">Allow Notification Alerts</string>
+    <string name="timer_permission_alarm_title">Allow Exact Alarms</string>
+    <string name="timer_permission_banner_body">Allow notifications so your focus alarm rings &amp; alerts you even when the app is closed.</string>
+    <string name="timer_permission_alarm_body">Allow Alarms &amp; Reminders so your timer alarm fires at the exact second in the background.</string>
+    <string name="btn_enable">Enable</string>
+
+    <string name="cd_add_task">Add new task</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="cd_delete_task">Delete task</string>
+
+    <!-- Weekly Timetable -->
+    <string name="title_schedule">Weekly Timetable</string>
+    <string name="subtitle_schedule">Organize your subjects and Mon–Sun study slots here.</string>
+    <string name="schedule_view_daily">Daily</string>
+    <string name="schedule_view_weekly_table">Weekly Table</string>
+    <string name="schedule_weekly_summary_format">%1$d weekly slots · %2$s planned · %3$d subjects</string>
+    <string name="schedule_table_time_col">Time Slot</string>
+    <string name="schedule_table_day_col">Day</string>
+    <string name="schedule_weekly_analysis_title">Weekly Subject Analysis</string>
+    <string name="day_all">All</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+    <string name="schedule_empty_all">No weekly study slots yet. Tap + Add Slot to build your timetable.</string>
+    <string name="schedule_empty_day">No study sessions scheduled for %1$s. Tap + Add Slot to plan one.</string>
+    <string name="btn_add_slot">+ Add Slot</string>
+    <string name="btn_manage_subjects">Manage Subjects</string>
+    <string name="add_study_slot">Add Study Slot</string>
+    <string name="edit_study_slot">Edit Study Slot</string>
+    <string name="label_day_of_week">Day of Week</string>
+    <string name="label_start_time">Start Time</string>
+    <string name="label_end_time">End Time</string>
+    <string name="btn_save_slot">Save Slot</string>
+    <string name="btn_update_slot">Update Slot</string>
+    <string name="error_end_after_start">End time must be after start time</string>
+    <string name="delete_slot_title">Delete Study Slot</string>
+    <string name="delete_slot_message">Remove %1$s (%2$s) from your timetable?</string>
+    <string name="cd_edit_session">Edit study slot</string>
+    <string name="cd_delete_session">Delete study slot</string>
+
+    <!-- Subject Manager -->
+    <string name="manage_subjects_title">Manage Subjects</string>
+    <string name="btn_add_subject">+ Add Subject</string>
+    <string name="add_subject_title">Add Subject</string>
+    <string name="edit_subject_title">Edit Subject</string>
+    <string name="hint_subject_name">Subject name (e.g., Biology)</string>
+    <string name="error_subject_name_required">Please enter a subject name</string>
+    <string name="label_subject_color">Choose Color</string>
+    <string name="btn_save">Save</string>
+    <string name="delete_subject_title">Delete Subject</string>
+    <string name="delete_subject_message">Delete \"%1$s\"? Any linked tasks and timetable slots will also be removed.</string>
+    <string name="cannot_delete_last_subject">Keep at least one subject for tasks and study slots.</string>
+    <string name="cd_edit_subject">Edit subject</string>
+    <string name="cd_delete_subject">Delete subject</string>
+
+    <!-- Pomodoro Focus Timer -->
+    <string name="title_timer">Focus Timer</string>
+    <string name="subtitle_timer">Stay locked in with flexible study timers and daily focus tracking.</string>
+    <string name="mode_focus">Focus</string>
+    <string name="mode_break">Short Break</string>
+    <string name="label_duration_presets">Duration</string>
+    <string name="preset_5m">5 min</string>
+    <string name="preset_10m">10 min</string>
+    <string name="preset_15m">15 min</string>
+    <string name="preset_25m">25 min</string>
+    <string name="preset_30m">30 min</string>
+    <string name="preset_1h">1:00 hr</string>
+    <string name="preset_1h30m">1.5 hr</string>
+    <string name="preset_custom">Custom</string>
+    <string name="preset_custom_value">Custom (%1$s)</string>
+    <string name="custom_timer_title">Custom Timer Duration</string>
+    <string name="custom_timer_helper">Set any duration (e.g., 10 min, 30 min, or 1 hr 00 min).</string>
+    <string name="hint_hours">Hours</string>
+    <string name="hint_minutes">Minutes</string>
+    <string name="error_invalid_duration">Enter between 1 min and 12 hrs</string>
+    <string name="btn_apply">Apply</string>
+    <string name="timer_pause_to_change">Pause or reset the timer to change duration.</string>
+    <string name="timer_tap_to_customize">Tap time to set custom</string>
+    <string name="timer_status_ready">Ready to focus</string>
+    <string name="timer_status_running">Focusing…</string>
+    <string name="timer_status_break_ready">Ready for a short break</string>
+    <string name="timer_status_break_running">Break time…</string>
+    <string name="timer_status_paused">Paused</string>
+    <string name="timer_status_completed">Session complete! Great work.</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_log_minutes">Log Completed Minutes</string>
+    <string name="timer_today_focus_format">Today\'s Focus: %1$d mins</string>
+    <string name="timer_yesterday_focus_format">Yesterday: %1$d mins</string>
+    <string name="timer_yesterday_streak_format">Yesterday: %1$d mins · Streak: %2$dd</string>
+    <string name="timer_last_subject_format">Last studied: %1$s</string>
+    <string name="timer_last_subject_none">Last studied: None yet today</string>
+    <string name="timer_logged_toast">Logged %1$d focus mins for %2$s!</string>
+    <string name="timer_log_min_requirement">Run Focus timer for at least 1 minute before logging.</string>
+    <string name="btn_focus_history">History</string>
+    <string name="focus_history_title">Focus History &amp; Growth</string>
+    <string name="history_metric_7days">7 Days</string>
+    <string name="history_metric_streak">Streak</string>
+    <string name="history_metric_all_time">All Time</string>
+    <string name="history_last_7_days_title">Last 7 Days Growth</string>
+    <string name="history_best_day_format">Best: %1$s</string>
+    <string name="history_daily_log_title">Previous Focus Days</string>
+    <string name="focus_history_summary_format">Last 7 days total: %1$d mins</string>
+    <string name="focus_history_empty">No focus sessions recorded yet. Start a timer to build your streak!</string>
+    <string name="btn_close">Close</string>
+    <string name="timer_complete_dialog_title">Time\'s Up!</string>
+    <string name="timer_complete_dialog_focus_msg">You completed %1$d mins of %2$s.</string>
+    <string name="timer_complete_dialog_break_msg">Your %1$d min break is finished. Ready to resume studying?</string>
+    <string name="btn_ok_stop_sound">OK</string>
+    <string name="btn_start_break">Start 5m Break</string>
+
+    <plurals name="history_streak_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+
+    <plurals name="history_sessions_count">
+        <item quantity="one">%1$d session</item>
+        <item quantity="other">%1$d sessions</item>
+    </plurals>
+
+    <plurals name="schedule_subject_slots">
+        <item quantity="one">%1$d slot</item>
+        <item quantity="other">%1$d slots</item>
+    </plurals>
+</resources>
